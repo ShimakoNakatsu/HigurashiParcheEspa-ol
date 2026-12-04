@@ -1,7 +1,9 @@
 # Higurashi Parche Español
-Traducción al español para Onikakushi y Watanagashi por **Universo When They Cry** & **LambdaDeltaGames**
+Parches al español de los cuatro primeros capítulos de Higurashi When They Cry Hou (Onikakushi, Watanagashi, Tatarigoroshi y Himatsubushi) por **Universo When They Cry** & **LambdaDeltaGames**.
 
 ##  Descargas de Parches
+
+**Requisito:** antes de aplicar el parche en español, instala la versión completa (Full) de [07th-Mod](https://wiki.07th-mod.com/Higurashi/Higurashi-Part-1---Voice-and-Graphics-Patch/) para tu capítulo.
 
 Descarga los parches correspondientes a cada capítulo.  
 El ".zip" es para instalación manual y el ".exe" es el autoinstalador.
