@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="[https://github.com/ShimakoNakatsu/HigurashiParcheEspa-ol/releases/download/higurashi-2027/VNPatchHub-2027.exe](https://github.com/ShimakoNakatsu/HigurashiParcheEspa-ol/releases/download/higurashi-2027/VNPatchHub.exe)"><img src="https://img.shields.io/badge/Descargar-VNPatch_Hub_2027-AD292F?style=for-the-badge&amp;labelColor=222429" width="350" alt="Descargar VNPatch Hub 2027 para Windows de 64 bits"></a><br>
+  <a href="https://github.com/ShimakoNakatsu/HigurashiParcheEspa-ol/releases/download/higurashi-2027/VNPatchHub.exe"><img src="https://img.shields.io/badge/Descargar-VNPatch_Hub_2027-AD292F?style=for-the-badge&amp;labelColor=222429" width="350" alt="Descargar VNPatch Hub 2027 para Windows de 64 bits"></a><br>
   <sub>Windows de 64 bits &nbsp;·&nbsp; Portátil &nbsp;·&nbsp; 42 MB</sub>
 </p>
 
@@ -29,7 +29,7 @@
 **Descarga solo el EXE.** El Hub sirve para los cinco capítulos y puede instalar 07th-Mod junto con la traducción.
 
 1. Instala o actualiza el capítulo en Steam y cierra el juego.
-2. Abre [`VNPatchHub-2027.exe`](https://github.com/ShimakoNakatsu/HigurashiParcheEspa-ol/releases/download/higurashi-2027/VNPatchHub-2027.exe), entra en **Higurashi** y elige el capítulo.
+2. Abre [`VNPatchHub.exe`](https://github.com/ShimakoNakatsu/HigurashiParcheEspa-ol/releases/download/higurashi-2027/VNPatchHub.exe), entra en **Higurashi** y elige el capítulo.
 3. Pulsa **Ver información → Ver requisitos** y comprueba la carpeta del juego.
    - Si te falta **07th-Mod**, deja marcada la opción **Instalar con el Hub** y pulsa **Instalar**.
    - Si ya lo tienes, pulsa **Instalar parche**.
