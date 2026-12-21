@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ShimakoNakatsu/HigurashiParcheEspa-ol/releases/download/higurashi-2027/VNPatchHub-2027.exe"><img src="https://img.shields.io/badge/Descargar-VNPatch_Hub_2027-AD292F?style=for-the-badge&amp;labelColor=222429" width="350" alt="Descargar VNPatch Hub 2027 para Windows de 64 bits"></a><br>
+  <a href="[https://github.com/ShimakoNakatsu/HigurashiParcheEspa-ol/releases/download/higurashi-2027/VNPatchHub-2027.exe](https://github.com/ShimakoNakatsu/HigurashiParcheEspa-ol/releases/download/higurashi-2027/VNPatchHub.exe)"><img src="https://img.shields.io/badge/Descargar-VNPatch_Hub_2027-AD292F?style=for-the-badge&amp;labelColor=222429" width="350" alt="Descargar VNPatch Hub 2027 para Windows de 64 bits"></a><br>
   <sub>Windows de 64 bits &nbsp;·&nbsp; Portátil &nbsp;·&nbsp; 42 MB</sub>
 </p>
 
